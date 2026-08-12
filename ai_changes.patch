@@ -1,0 +1,13 @@
+AI patch export
+
+# Modified files:
+# - tools.py
+# - tests/test_apply_code_patch_branch.py
+
+--- tools.py (current content)
+
+"""
+tools.py
+---
+
+
